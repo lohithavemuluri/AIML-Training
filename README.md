@@ -24,9 +24,13 @@ In this project, I analysed a student performance dataset to understand the fact
 -->Prepared a short EDA summary based on the findings
 
 **Tools Used:**
+
 Python
+
 Pandas
+
 NumPy
+
 Matplotlib
 
 **Project 2:** Titanic Data Cleaning & Passenger Analysis
@@ -55,9 +59,13 @@ In this project, I worked with the Titanic dataset and analysed passenger inform
 -->Prepared an EDA report with the main findings
 
 **Tools Used:**
+
 Python
+
 Pandas
+
 NumPy
+
 Matplotlib
 
 **Project 3:** Wine Quality Exploratory Data Analysis
@@ -86,9 +94,13 @@ This project focuses on exploring a Wine Quality dataset. I analysed the differe
 -->Wrote conclusions based on the analysis
 
 **Tools Used:**
+
 Python
+
 Pandas
+
 NumPy
+
 Matplotlib
 
 **project -4:** Diamond Price Analysis
@@ -117,9 +129,13 @@ In this project, I analysed a Diamonds dataset to understand how different featu
 -->Prepared business insights from the analysis
 
 **Tools Used:**
+
 Python
+
 Pandas
+
 NumPy
+
 Matplotlib
 
 **Project 5:** Retail Sales Analysis Dashboard
@@ -148,7 +164,11 @@ This project analyses retail sales data to understand sales and profit performan
 -->Prepared an executive summary based on the results
 
 **Tools Used:**
+
 Python
+
 Pandas
+
 NumPy
+
 Matplotlib
