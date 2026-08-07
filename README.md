@@ -6,13 +6,21 @@ In this project, I analysed a student performance dataset to understand the fact
 **Dataset**:Student Performance Dataset
 
 **What I Did:**
+
 -->Loaded and explored the dataset
+
 -->Checked and handled missing values
+
 -->Removed duplicate records
+
 -->Calculated statistical measures such as mean, median, variance, and standard deviation
+
 -->Detected and treated outliers
+
 -->Analysed correlations between different features
+
 -->Created Bar Charts, Line Charts, Histograms, and Scatter Plots
+
 -->Prepared a short EDA summary based on the findings
 
 **Tools Used:**
@@ -29,13 +37,21 @@ In this project, I worked with the Titanic dataset and analysed passenger inform
 **Dataset:** Titanic dataset
 
 **What I Did:**
+
 -->Loaded and explored the Titanic dataset
+
 -->Identified and handled missing values
+
 -->Removed duplicate records
+
 -->Detected and treated outliers
+
 -->Filtered passenger data based on different conditions
+
 -->Grouped the data to analyse passenger and survival statistics
+
 -->Created different visualizations to understand the data
+
 -->Prepared an EDA report with the main findings
 
 **Tools Used:**
@@ -52,13 +68,21 @@ This project focuses on exploring a Wine Quality dataset. I analysed the differe
 **Dataset:** Wine quality dataset
 
 **What I Did:**
+
 -->Loaded and explored the dataset and its features
+
 -->Calculated descriptive statistics
+
 -->Checked relationships between numerical features
+
 -->Performed correlation analysis
+
 -->Detected and analysed outliers
+
 -->Filtered and sorted the data
+
 -->Created visualizations to understand the dataset
+
 -->Wrote conclusions based on the analysis
 
 **Tools Used:**
@@ -75,13 +99,21 @@ In this project, I analysed a Diamonds dataset to understand how different featu
 **Dataset:** Diamonds Dataset
 
 **What I Did:**
+
 -->Loaded and explored the dataset
+
 -->Checked and handled missing values
+
 -->Removed duplicate records
+
 -->Detected and treated outliers
+
 -->Performed statistical analysis
+
 -->Analysed relationships between different features
+
 -->Created visualizations to understand price patterns
+
 -->Prepared business insights from the analysis
 
 **Tools Used:**
@@ -98,13 +130,21 @@ This project analyses retail sales data to understand sales and profit performan
 **Dataset:** Superstore Sales Dataset
 
 **What I Did:**
+
 -->Loaded and cleaned the dataset
+
 -->Filtered and grouped the data
+
 -->Calculated sales and profit statistics
+
 -->Analysed region-wise performance
+
 -->Analysed category-wise performance
+
 -->Created different charts and visualizations
+
 -->Identified useful patterns and trends
+
 -->Prepared an executive summary based on the results
 
 **Tools Used:**
